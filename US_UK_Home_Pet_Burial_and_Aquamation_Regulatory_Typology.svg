@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 560" width="960" height="560" role="img" aria-labelledby="title desc">
+  <title id="title">UK and US Companion-Animal Aftercare Legal Typology and Flame vs Aquamation Ash Volume</title>
+  <desc id="desc">Two-panel reference diagram comparing UK and US companion-animal home burial environmental setbacks, federal marine scattering exclusions under 40 CFR 229.1, and flame cremation versus alkaline hydrolysis (aquamation) returned mineral ash volume.</desc>
+  <rect width="960" height="560" fill="#ffffff"/>
+  <text x="480" y="36" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="20" font-weight="700" fill="#1f2937">UK &amp; US Companion-Animal Burial Setbacks, Marine Rules &amp; Ash Volume</text>
+  <text x="480" y="58" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" fill="#4b5563">Verified environmental setback zones (UK Environment Agency / US state &amp; EPA rules) and flame vs. aquamation ash-volume scaling</text>
+
+  <!-- Panel A (Left): Environmental Setback & Decision Typology -->
+  <rect x="28" y="80" width="444" height="426" rx="8" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.2"/>
+  <text x="250" y="106" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="14.5" font-weight="700" fill="#1e293b">A. Home Burial &amp; Scattering Regulatory Typology</text>
+
+  <!-- Box 1: UK -->
+  <rect x="48" y="122" width="404" height="106" rx="6" fill="#ecfdf5" stroke="#059669" stroke-width="1.2"/>
+  <text x="62" y="143" font-family="DejaVu Sans, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#065f46">United Kingdom (England, Wales, Scotland, NI)</text>
+  <text x="62" y="162" font-family="DejaVu Sans, Arial, sans-serif" font-size="11.5" fill="#1f2937">- Domestic garden where pet lived only (landowner consent)</text>
+  <text x="62" y="180" font-family="DejaVu Sans, Arial, sans-serif" font-size="11.5" fill="#1f2937">- Drinking borehole/well: &gt;= 250 m | Watercourse: &gt;= 30 m</text>
+  <text x="62" y="198" font-family="DejaVu Sans, Arial, sans-serif" font-size="11.5" fill="#1f2937">- Field drain: &gt;= 10 m | Soil cover: 60 cm (clay) to 1 m (sandy)</text>
+  <text x="62" y="216" font-family="DejaVu Sans, Arial, sans-serif" font-size="11.5" fill="#1f2937">- Keep clear of Source Protection Zone 1 &amp; water table</text>
+
+  <!-- Box 2: US State & Municipal -->
+  <rect x="48" y="242" width="404" height="114" rx="6" fill="#eff6ff" stroke="#2563eb" stroke-width="1.2"/>
+  <text x="62" y="263" font-family="DejaVu Sans, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#1e40af">United States (50 States + DC + Municipal Codes)</text>
+  <text x="62" y="282" font-family="DejaVu Sans, Arial, sans-serif" font-size="11.5" fill="#1f2937">- Rural/suburban private land: broadly permitted with setbacks</text>
+  <text x="62" y="300" font-family="DejaVu Sans, Arial, sans-serif" font-size="11.5" fill="#1f2937">- Major cities (NYC, LA, Chicago, DC, etc.) often prohibit</text>
+  <text x="62" y="318" font-family="DejaVu Sans, Arial, sans-serif" font-size="11.5" fill="#1f2937">  backyard burial inside city limits via sanitation ordinances</text>
+  <text x="62" y="336" font-family="DejaVu Sans, Arial, sans-serif" font-size="11.5" fill="#1f2937">- USFWS/AVMA: deep cover or cremation after pentobarbital</text>
+
+  <!-- Box 3: Federal Marine & Parks -->
+  <rect x="48" y="370" width="404" height="118" rx="6" fill="#fef2f2" stroke="#dc2626" stroke-width="1.2"/>
+  <text x="62" y="391" font-family="DejaVu Sans, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#991b1b">Key Exclusions: Marine &amp; Protected Public Land</text>
+  <text x="62" y="410" font-family="DejaVu Sans, Arial, sans-serif" font-size="11.5" fill="#1f2937">- US EPA 40 CFR 229.1 Burial at Sea general permit covers</text>
+  <text x="62" y="427" font-family="DejaVu Sans, Arial, sans-serif" font-size="11.5" fill="#1f2937">  HUMAN remains only (companion animals excluded)</text>
+  <text x="62" y="446" font-family="DejaVu Sans, Arial, sans-serif" font-size="11.5" fill="#1f2937">- Many US National Park compendiums &amp; UK upland peatlands</text>
+  <text x="62" y="463" font-family="DejaVu Sans, Arial, sans-serif" font-size="11.5" fill="#1f2937">  restrict or prohibit scattering ashes due to soil pH / ecology</text>
+
+  <!-- Panel B (Right): Flame Cremation vs Aquamation Ash Volume -->
+  <rect x="488" y="80" width="444" height="426" rx="8" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.2"/>
+  <text x="710" y="106" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="14.5" font-weight="700" fill="#1e293b">B. Flame Cremation vs. Aquamation Ash Volume</text>
+  <text x="710" y="124" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="11.5" fill="#4b5563">Recommended urn cavity (cu in) including +10% + 3 cu in clearance</text>
+
+  <!-- Plot axes x=555..900, y=150..420 (height=270, max 135 cu in => 2px/cu in) -->
+  <g stroke="#e2e8f0" stroke-width="1">
+    <line x1="555" y1="150" x2="900" y2="150"/>
+    <line x1="555" y1="217.5" x2="900" y2="217.5"/>
+    <line x1="555" y1="285" x2="900" y2="285"/>
+    <line x1="555" y1="352.5" x2="900" y2="352.5"/>
+  </g>
+  <line x1="555" y1="150" x2="555" y2="420" stroke="#334155" stroke-width="1.8"/>
+  <line x1="555" y1="420" x2="900" y2="420" stroke="#334155" stroke-width="1.8"/>
+
+  <g font-family="DejaVu Sans, Arial, sans-serif" font-size="11" fill="#475569" text-anchor="end">
+    <text x="547" y="154">135</text>
+    <text x="547" y="221">100</text>
+    <text x="547" y="289">68</text>
+    <text x="547" y="356">34</text>
+    <text x="547" y="424">0</text>
+  </g>
+  <text x="510" y="285" text-anchor="middle" transform="rotate(-90 510 285)" font-family="DejaVu Sans, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#334155">Urn Cavity Volume (cu in)</text>
+
+  <!-- Grouped Bars for 10 lb (Cat), 30 lb (Small Dog), 60 lb (Med Dog), 88 lb (Large Dog) -->
+  <!-- 10 lb: Flame 14 cu in (28px), Aqua +25% = 17.5 cu in (35px) -->
+  <rect x="575" y="392" width="24" height="28" fill="#475569"/>
+  <rect x="601" y="385" width="24" height="35" fill="#0f766e"/>
+  <text x="600" y="438" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="11" fill="#1f2937">10 lb</text>
+  <text x="600" y="452" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="10" fill="#64748b">(4.5 kg)</text>
+
+  <!-- 30 lb: Flame 36 cu in (72px), Aqua +25% = 45 cu in (90px) -->
+  <rect x="658" y="348" width="24" height="72" fill="#475569"/>
+  <rect x="684" y="330" width="24" height="90" fill="#0f766e"/>
+  <text x="683" y="438" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="11" fill="#1f2937">30 lb</text>
+  <text x="683" y="452" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="10" fill="#64748b">(13.6 kg)</text>
+
+  <!-- 60 lb: Flame 69 cu in (138px), Aqua +25% = 86.3 cu in (172.5px) -->
+  <rect x="741" y="282" width="24" height="138" fill="#475569"/>
+  <rect x="767" y="247.5" width="24" height="172.5" fill="#0f766e"/>
+  <text x="766" y="438" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="11" fill="#1f2937">60 lb</text>
+  <text x="766" y="452" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="10" fill="#64748b">(27.2 kg)</text>
+
+  <!-- 88 lb: Flame 99.8 cu in (200px), Aqua +25% = 124.8 cu in (249.5px) -->
+  <rect x="824" y="220" width="24" height="200" fill="#475569"/>
+  <rect x="850" y="170.5" width="24" height="249.5" fill="#0f766e"/>
+  <text x="849" y="438" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="11" fill="#1f2937">88 lb</text>
+  <text x="849" y="452" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="10" fill="#64748b">(40 kg)</text>
+
+  <!-- Legend -->
+  <rect x="572" y="148" width="13" height="13" fill="#475569"/><text x="591" y="159" font-family="DejaVu Sans, Arial, sans-serif" font-size="11.5" fill="#1f2937">Flame cremation baseline</text>
+  <rect x="572" y="168" width="13" height="13" fill="#0f766e"/><text x="591" y="179" font-family="DejaVu Sans, Arial, sans-serif" font-size="11.5" fill="#1f2937">Aquamation (+20-32%; plotted +25%)</text>
+
+  <text x="710" y="482" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="11" fill="#475569">Aquamation preserves fine bone mineral (20-32% larger volume than flame).</text>
+
+  <text x="480" y="538" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="11" fill="#6b7280">Sources: UK Environment Agency, SEPA/NetRegs, DAERA NI, US EPA 40 CFR 229.1, US state codes, CANA aquamation benchmark. CC BY 4.0.</text>
+</svg>

@@ -1,0 +1,116 @@
+{
+  "$schema": "https://datapackage.org/profiles/2.0/datapackage.json",
+  "name": "us-uk-pet-burial-aquamation-laws-2026",
+  "title": "2026-2027 US & UK Home Pet Burial, Watercourse Setback, Ocean Scattering & Aquamation Legal Reference Dataset",
+  "version": "1.0.0",
+  "homepage": "https://whitedoeurns.com/pages/us-uk-pet-burial-and-aquamation-laws-2026",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "path": "https://creativecommons.org/licenses/by/4.0/",
+      "title": "Creative Commons Attribution 4.0 International"
+    }
+  ],
+  "contributors": [
+    {
+      "title": "White Doe",
+      "role": "author",
+      "path": "https://whitedoeurns.com"
+    }
+  ],
+  "sources": [
+    {
+      "title": "GOV.UK Environment Agency: Animal burials — prevent groundwater pollution",
+      "path": "https://www.gov.uk/guidance/animal-burials-prevent-groundwater-pollution"
+    },
+    {
+      "title": "NetRegs / SEPA: Animal carcass burial (Scotland)",
+      "path": "https://www.netregs.org.uk/environmental-topics/waste/agricultural-waste/animal-carcass-burial/"
+    },
+    {
+      "title": "DAERA Northern Ireland: Pet cemeteries & Paragraph 37 exemption",
+      "path": "https://www.daera-ni.gov.uk/articles/pet-cemeteries"
+    },
+    {
+      "title": "US EPA: Burial at Sea (40 CFR 229.1 — human remains scope)",
+      "path": "https://www.epa.gov/ocean-dumping/burial-sea"
+    },
+    {
+      "title": "State Departments of Agriculture, Environmental Quality & State Legislatures (50 US States + DC)",
+      "path": "https://www.usa.gov/state-governments"
+    }
+  ],
+  "resources": [
+    {
+      "name": "us-uk-pet-burial-aquamation-laws-2026",
+      "path": "us-uk-pet-burial-aquamation-laws-2026.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "jurisdiction_id",
+            "type": "string"
+          },
+          {
+            "name": "country",
+            "type": "string"
+          },
+          {
+            "name": "jurisdiction_code",
+            "type": "string"
+          },
+          {
+            "name": "jurisdiction_name",
+            "type": "string"
+          },
+          {
+            "name": "jurisdiction_type",
+            "type": "string"
+          },
+          {
+            "name": "home_burial_rule",
+            "type": "string"
+          },
+          {
+            "name": "soil_cover_note",
+            "type": "string"
+          },
+          {
+            "name": "water_setback_note",
+            "type": "string"
+          },
+          {
+            "name": "major_city_override_note",
+            "type": "string"
+          },
+          {
+            "name": "pentobarbital_advisory",
+            "type": "string"
+          },
+          {
+            "name": "pet_aquamation_note",
+            "type": "string"
+          },
+          {
+            "name": "statute_or_agency_citation",
+            "type": "string"
+          },
+          {
+            "name": "verification_basis",
+            "type": "string"
+          },
+          {
+            "name": "source_url",
+            "type": "string"
+          },
+          {
+            "name": "verified_date",
+            "type": "string"
+          }
+        ]
+      }
+    }
+  ]
+}
